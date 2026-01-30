@@ -1,0 +1,6 @@
+C:/Users/errorinever/stm32_projects/Blink_baremetal/Blink_baremetal/build/Debug/CMakeFiles/Blink_baremetal.dir
+C:/Users/errorinever/stm32_projects/Blink_baremetal/Blink_baremetal/build/Debug/CMakeFiles/edit_cache.dir
+C:/Users/errorinever/stm32_projects/Blink_baremetal/Blink_baremetal/build/Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/errorinever/stm32_projects/Blink_baremetal/Blink_baremetal/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+C:/Users/errorinever/stm32_projects/Blink_baremetal/Blink_baremetal/build/Debug/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+C:/Users/errorinever/stm32_projects/Blink_baremetal/Blink_baremetal/build/Debug/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir

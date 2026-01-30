@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/errorinever/stm32_projects/Blink_baremetal/Blink_baremetal/build/Debug/cmake_install.cmake",
+		"C:/Users/errorinever/stm32_projects/Blink_baremetal/Blink_baremetal/build/Debug/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
